@@ -1,0 +1,28 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug STM32F405RG",
+            "type": "cortex-debug",
+            "request": "launch",
+            "servertype": "jlink",
+            "device": "STM32F405RG",
+            "interface": "swd",
+            "executable": "${workspaceFolder}/target/thumbv7em-none-eabihf/debug/stm32f4-demo",
+            "cwd": "${workspaceFolder}",
+            "showDevDebugOutput": "raw",
+            "serverpath": "D:/Program Files/SEGGER/JLink_V816/JLinkGDBServerCL.exe",
+            "preLaunchTask": "cargo build",
+            "serverArgs": [
+                "-if",
+                "SWD",
+                "-speed",
+                "4000",
+                "-device",
+                "STM32F405RG"
+            ],
+            "runToMain": true,
+            "svdFile": "${workspaceFolder}/STM32F4.svd"
+        }
+    ]
+}

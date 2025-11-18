@@ -1,0 +1,24 @@
+[package]
+name = "stm32f4-demo"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+cortex-m = "^0.7.3"
+cortex-m-rt = "^0.7.3"
+embedded-hal = "0.2.4"
+panic-halt = "^0.2.0"
+nb = "1.0"
+heapless = "0.8"  # 最新版本
+
+[dependencies.stm32f4xx-hal]
+features = ["stm32f405"]
+version = "0.20.0"
+
+[profile.release]
+# Many of these settings are recommended for embedded work
+codegen-units = 1
+incremental = false
+debug = true
+lto = true
+
