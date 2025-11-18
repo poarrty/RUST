@@ -1,0 +1,2 @@
+# RUST
+first rust
